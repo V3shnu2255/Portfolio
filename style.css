@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* 
+:root{
+    --variable-name:value
+} 
+*/
+
+:root {
+    --primary-color: #6366f1;
+    --secondary-color: #8b5cf6;
+    --accent-color: #06b6d4;
+    --dark-bg: #0f172a;
+    --card-bg: #1e293b;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --gradient-1: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    --gradient-2: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+}
+
+body{
+    background-color: var(--dark-bg);
+    font-family: 'Inter', sans-serif;
+}
+
+.dark-bg{
+    background-color: var(--dark-bg);
+}
+
+.navbar{
+    padding: .8rem;
+}
+
+.nav-link{
+    color: var(--text-secondary) !important;
+    transition: transform 0.2s ease-in;
+}
+
+.nav-link:hover{
+    color: var(--primary-color);
+    transform: translateY(-5px);
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.navbar-brand{
+    color: var(--secondary-color) !important;
+}
+
+.secondary-text{
+    color: var(--text-secondary);
+}
+
+.text-gradient-1{
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gradient-1{
+    background: var(--gradient-1);
+}
+
+.gradient-2{
+    background: var(--gradient-2);
+}
+
+.btn-1, .btn-2{
+    padding: .8rem 2rem;
+}
+
+.btn-1:hover{
+    box-shadow: 0px 4px 30px rgba(99, 102, 241, 0.4);
+}
+
+.btn-2{
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-1:hover{
+    color: white;
+}
+
+.btn-2:hover{
+    color: white;
+    background-color: var(--primary-color);
+}
+
+.hero-p{
+    font-size: 1.1rem;
+}
+
+.hero{
+    margin-bottom: 250px;
+}
+
+/* about section */
+.about-body {
+    background-color: #192232;
+    transition: transform 0.2s ease-in-out;
+}
+
+.about-body:hover{
+    background-color: #1E293B;
+    transform: translateY(-10px);
+    box-shadow: 0px 4px 20px rgb(0, 0, 0, 0.3);
+}
+
+.about h2{
+    color: var(--primary-color);
+}
+
+.about p{
+    color: white;
+}
+
+.about{
+    margin-bottom: 150px;
+}
+
+/* skills */
+.skills h2{
+    color: var(--primary-color);
+}
+
+.rating-bar {
+    width: 80%;
+    height: 6.5px;
+    background: #364254;
+    border-radius: 10px;
+    margin-bottom: 35px;
+}
+
+.rating-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    background: var(--gradient-1);
+}
+
+.skill:nth-child(1) .rating-fill{
+    width: 85%;
+}
+
+.skill:nth-child(2) .rating-fill{
+    width: 78%;
+}
+
+.skill:nth-child(3) .rating-fill{
+    width: 70%;
+}
+
+.skill:nth-child(4) .rating-fill{
+    width: 90%;
+}
+
+.skill-card{
+    background-color: #1E293B;
+    color: white;
+    min-height: 300px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.skill-card i{
+    color: var(--primary-color);
+}
+
+.skill-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 4px 20px rgb(0, 0, 0, 0.3);
+}
